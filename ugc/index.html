@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolas Dkhissi · UGC creator & content strategist</title>
+<meta name="description" content="UGC-portfolio van Nicolas Dkhissi, content creator uit België. Advertentievideo's in het Nederlands en het Frans voor Burger King, Coolblue, Hubo, STROXX en Accountable.">
+<link rel="canonical" href="https://nicolasdkhissi.com/ugc/">
+<meta property="og:title" content="Nicolas Dkhissi · UGC-portfolio">
+<meta property="og:description" content="UGC-ads in het Nederlands en het Frans. Burger King, Coolblue, Hubo, STROXX, Accountable.">
+<meta property="og:image" content="https://nicolasdkhissi.com/assets/me/nicolas-portret.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/switch.css">
+<style>
+  /* 1. me */
+  .me{background:#141414;color:#fff;padding:72px 0 88px;overflow:hidden}
+  .me .wrap{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center}
+  .me .polaroid{transform:rotate(-4deg);max-width:340px;width:100%;padding:14px 14px 60px;background:#f2f1eb}
+  .me .polaroid img{aspect-ratio:3/4;object-position:center 20%}
+  .me .polaroid figcaption{color:#141414}
+  .me h1{font-size:clamp(56px,9vw,124px);font-weight:800;color:#ff5a52;line-height:.92;letter-spacing:-.03em}
+  .me .role{display:block;font:600 clamp(16px,1.8vw,22px)/1 Inter;letter-spacing:.32em;text-transform:uppercase;margin:22px 0 26px;color:#e9e9e9}
+  .me .lead{color:#cfcfcf}
+  .me .tags{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 32px}
+  .me .tags span{border:1px solid #3a3a3a;border-radius:999px;padding:8px 14px;font-size:14px;color:#e9e9e9}
+  .me .btn-ghost{border-color:#fff;color:#fff}
+  .me .btn-ghost:hover{background:#fff;color:#141414}
+  .me .contact-line{margin-top:26px;font-size:15px;color:#a9a9a9}
+  .me .contact-line a{text-decoration:none;color:#fff}
+
+  /* brands grid */
+  .logo-wall{display:grid;grid-template-columns:repeat(8,1fr);gap:18px;margin-top:40px}
+  .logo-wall figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 10px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-weight:600;font-size:14px}
+  .logo-wall img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+  .logo-txt{width:64px;height:64px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 15px/1 "Bricolage Grotesque";letter-spacing:.02em}
+
+  /* 4. about */
+  .about-me{background:var(--pink)}
+  .about-me .about-grid{grid-template-columns:.9fr 1.1fr}
+  .about-me .polaroid{max-width:460px;transform:rotate(-3deg)}
+  .about-me .polaroid img{aspect-ratio:4/3}
+
+  /* 6. cta */
+  .cta-photo{position:relative;margin:0 24px 24px;border-radius:32px;overflow:hidden;color:#fff;min-height:520px;display:flex;align-items:center}
+  .cta-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .cta-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,20,.86) 0%,rgba(20,20,20,.6) 55%,rgba(20,20,20,.15) 100%)}
+  .cta-photo .inner{position:relative;z-index:1;padding:72px 56px;max-width:680px}
+  .cta-photo h2{font-size:clamp(48px,7vw,92px);color:#ff5a52;text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
+  .cta-photo .lead{color:#e6e6e6;margin:22px 0 30px}
+  .cta-photo .card{background:#fff;color:var(--red);border-radius:18px;padding:18px 22px;margin-top:30px;font:700 17px/1.5 "Bricolage Grotesque";display:inline-block}
+  .cta-photo .card a{text-decoration:none}
+  .btn-white{background:#fff;color:var(--ink)}
+  .btn-line{border:1.5px solid rgba(255,255,255,.75);color:#fff}
+  .btn-line:hover{background:#fff;color:var(--ink)}
+
+  @media (max-width:960px){
+    .me .wrap{grid-template-columns:1fr;gap:40px;justify-items:start}
+    .me .polaroid{max-width:260px}
+    .logo-wall{grid-template-columns:repeat(4,1fr)}
+    .about-me .about-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    .logo-wall{grid-template-columns:repeat(2,1fr)}
+    .cta-photo{margin:0 10px 10px;min-height:0}
+    .cta-photo .inner{padding:56px 24px}
+    .cta-photo::after{background:rgba(20,20,20,.72)}
+    .cta-photo .card{font-size:14px;max-width:100%;overflow-wrap:anywhere}
+    .me .contact-line{overflow-wrap:anywhere}
+  }
+
+  /* review screenshot */
+  .mailshot{margin:44px auto 0;max-width:760px;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(20,20,20,.08)}
+  .mail-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--line);font-size:14px}
+  .mail-head .dot{width:10px;height:10px;border-radius:50%;background:#8b5cf6}
+  .mail-head span:last-child{color:var(--muted);margin-left:auto}
+  .mailshot img{width:100%;padding:8px 6px}
+  .mailshot figcaption{padding:0 20px 16px;font-size:13px;color:var(--muted)}
+  .feature.rev{grid-template-columns:1fr 340px;margin-top:64px}
+  .feature.rev > .clip{order:2}
+  @media (max-width:760px){.feature.rev{grid-template-columns:1fr}.feature.rev > .clip{order:0}}
+  .socials{display:flex;gap:10px;margin-top:22px}
+  .socials a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;border:1px solid #3a3a3a;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500;transition:.15s}
+  .socials a:hover{background:#fff;color:#141414}
+  .hooks.two{grid-template-columns:repeat(2,1fr);max-width:540px}
+  .hooks.three{grid-template-columns:repeat(3,1fr);max-width:820px}
+  .crosslink{margin-top:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 28px}
+  .crosslink p{margin:0;max-width:620px;color:var(--ink-2)}
+  @media (max-width:760px){.hooks.three{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="switch" aria-label="Diensten"><div class="sw">
+    <a href="/"><b>KMO's</b><small>Social media van A tot Z</small></a>
+    <a href="/merken/"><b>Merken</b><small>Content op maandbasis</small></a>
+    <a href="/ugc/" class="on" aria-current="page"><b>UGC-ads</b><small>Advertentievideo's</small></a>
+  </div></nav>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Nicolas<span>.</span></a>
+    <ul>
+      <li><a href="#merken">Merken</a></li>
+      <li><a href="#voorbeelden">Voorbeelden</a></li>
+      <li><a href="#over">Over mij</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+    </ul>
+    <a class="btn btn-red" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1. MIJ -->
+  <section class="me">
+    <div class="wrap">
+      <figure class="polaroid"><img src="/assets/me/nicolas-portret.jpg" alt="Nicolas Dkhissi"><figcaption>Nicolas 👋</figcaption></figure>
+      <div>
+        <h1>Nicolas<br>Dkhissi</h1>
+        <span class="role">UGC creator &amp; content strategist</span>
+        <p class="lead">Advertentievideo's die eruitzien alsof een echte klant ze filmde. Ik schrijf, speel en monteer ze, in het Nederlands én het Frans.</p>
+        <div class="tags"><span>🇧🇪 NL &amp; FR</span><span>⏱️ Sinds 2022 voor merken</span><span>🎬 Idee → script → video</span><span>📱 Meta · TikTok · Reels</span></div>
+        <div class="hero-cta">
+          <a class="btn btn-red" href="#contact">Werk met mij →</a>
+          <a class="btn btn-ghost" href="#voorbeelden">Bekijk mijn ads</a>
+        </div>
+        <div class="socials"><a href="https://www.instagram.com/nicolasvantiktok/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@nicolasvantiktok" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.7 4 3.9v3.2c-1.5.1-2.9-.4-4-1.2v6.3c0 3.4-2.6 5.8-5.8 5.8S5 18.6 5 15.4c0-3.4 2.9-6 6.4-5.6v3.3c-1.5-.4-3.1.7-3.1 2.3 0 1.3 1.1 2.4 2.5 2.4 1.5 0 2.5-1 2.5-2.7V3h3.3z"/></svg><span>TikTok</span></a></div>
+        <p class="contact-line"><a href="mailto:Nicolas-contentcreator@nicolasdkhissi.com">Nicolas-contentcreator@nicolasdkhissi.com</a> · <a href="tel:+32497230702">0497 23 07 02</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MERKEN -->
+  <section id="merken" style="padding:80px 0 40px">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="eyebrow">Brands I've worked with</span>
+        <h2>Merken waarvoor ik<br>voor de camera stond.</h2>
+      </div>
+      <div class="logo-wall reveal">
+        <figure><img src="/assets/logos/burgerking.png" alt="">Burger King</figure>
+        <figure><img src="/assets/logos/coolblue.png" alt="">Coolblue</figure>
+        <figure><img src="/assets/logos/hubo.png" alt="">Hubo</figure>
+        <figure><img src="/assets/logos/accountable.png" alt="">Accountable</figure>
+        <figure><img src="/assets/logos/lecot.png" alt="">Lecot · STROXX</figure>
+        <figure><img src="/assets/logos/zapetti.png" alt="">Zapetti</figure>
+        <figure><img src="/assets/logos/hetbelgischrijbewijs.png" alt="">Het Belgisch Rijbewijs</figure>
+        <figure><img src="/assets/logos/sncb.png" alt="">SNCB · OUIGO</figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. VOORBEELDEN (enkel echte UGC-ads) -->
+  <section id="voorbeelden">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Echte UGC-ads</span>
+        <h2>Ads die ik maakte<br>voor merken.</h2>
+        <p class="lead" style="margin-top:14px">Elke ad komt met meerdere hooks, zodat je kan testen welke opening het best scoort. Ga met je muis over een video, of klik erop voor geluid.</p>
+      </div>
+
+      <div class="reveal" style="margin-top:56px">
+        <span class="eyebrow">Accountable · FR</span>
+        <h3 class="sub-h">1 ad, 3 hooks.</h3>
+        <p class="lead" style="margin-top:14px">Dezelfde ad met 3 verschillende openingen, plus de basisversie.</p>
+      </div>
+      <div class="hooks reveal">
+        <figure class="clip" data-src="/assets/work/hook-1.mp4" data-img="/assets/work/hook-1.jpg" data-cap="Hook 1 · Selfie"><div class="phone"><span class="lang">FR</span><video src="/assets/work/hook-1.mp4" poster="/assets/work/hook-1.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Hook 1</b><span>Selfie</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/hook-2.mp4" data-img="/assets/work/hook-2.jpg" data-cap="Hook 2 · In het gras"><div class="phone"><span class="lang">FR</span><video src="/assets/work/hook-2.mp4" poster="/assets/work/hook-2.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Hook 2</b><span>In het gras</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/hook-3.mp4" data-img="/assets/work/hook-3.jpg" data-cap="Hook 3 · Excusez-moi"><div class="phone"><span class="lang">FR</span><video src="/assets/work/hook-3.mp4" poster="/assets/work/hook-3.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Hook 3</b><span>Excusez-moi</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/hook-0.mp4" data-img="/assets/work/hook-0.jpg" data-cap="Basisversie · Zonder extra hook"><div class="phone"><span class="lang">FR</span><video src="/assets/work/hook-0.mp4" poster="/assets/work/hook-0.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Basisversie</b><span>Zonder extra hook</span></figcaption></figure>
+      </div>
+
+
+      <div class="reveal" style="margin-top:72px">
+        <span class="eyebrow">Zapetti · NL &amp; FR</span>
+        <h3 class="sub-h">1 ad, 2 talen.</h3>
+        <p class="lead" style="margin-top:14px">Dezelfde actie-ad in het Nederlands en in het Frans, zodat het merk heel België bereikt met één creator.</p>
+      </div>
+      <div class="hooks two reveal">
+        <figure class="clip" data-src="/assets/work/zapetti-nl.mp4" data-img="/assets/work/zapetti-nl.jpg" data-cap="Nederlands · Actie Zapetti"><div class="phone"><span class="lang">NL</span><video src="/assets/work/zapetti-nl.mp4" poster="/assets/work/zapetti-nl.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Nederlands</b><span>Actie Zapetti</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/zapetti-fr.mp4" data-img="/assets/work/zapetti-fr.jpg" data-cap="Frans · Action Zapetti"><div class="phone"><span class="lang">FR</span><video src="/assets/work/zapetti-fr.mp4" poster="/assets/work/zapetti-fr.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Frans</b><span>Action Zapetti</span></figcaption></figure>
+      </div>
+
+      <div class="feature rev reveal" style="margin-top:80px">
+        <figure class="clip" data-src="/assets/work/stroxx-ugc.mp4" data-img="/assets/work/stroxx-ugc.jpg" data-cap="STROXX · Dingen die alleen vakmannen begrijpen"><div class="phone"><span class="lang">NL</span><video src="/assets/work/stroxx-ugc.mp4" poster="/assets/work/stroxx-ugc.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div></figure>
+        <div>
+          <span class="tagline">STROXX · Lecot · NL</span>
+          <h3>"Dingen die alleen vakmannen begrijpen"</h3>
+          <p>Een herkenbaar moment op de werf als hook, het gereedschap in actie, en een vakman die praat zoals vakmannen praten.</p>
+        </div>
+      </div>
+
+      <div class="feature reveal" style="margin-top:64px">
+        <figure class="clip" data-src="/assets/work/stroxx-ugc-smoke.mp4" data-img="/assets/work/stroxx-ugc-smoke.jpg" data-cap="STROXX · Da's niet suppose to roken hè"><div class="phone"><span class="lang">NL</span><video src="/assets/work/stroxx-ugc-smoke.mp4" poster="/assets/work/stroxx-ugc-smoke.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div></figure>
+        <div>
+          <span class="tagline">STROXX · Lecot · NL</span>
+          <h3>"Da's niet suppose… to roken hè"</h3>
+          <p>Een rokende leiding en een vakman die meteen weet wat er moet gebeuren: met maar 2 tools opgelost. Geen reclame-gevoel, wel een ad.</p>
+        </div>
+      </div>
+
+      <div class="reveal" style="margin-top:80px">
+        <span class="eyebrow">Meer ads · NL &amp; FR</span>
+        <h3 class="sub-h">Voor grote merken.</h3>
+        <p class="lead" style="margin-top:14px">Product in de hand, een echte situatie en een hook in de eerste seconden. Zo voelt het niet als reclame.</p>
+      </div>
+      <div class="hooks three reveal">
+        <figure class="clip" data-src="/assets/work/bk-roulette.mp4" data-img="/assets/work/bk-roulette.jpg" data-cap="Burger King · Whopper Roulette in de app"><div class="phone"><span class="lang">FR</span><video src="/assets/work/bk-roulette.mp4" poster="/assets/work/bk-roulette.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Burger King</b><span>Whopper Roulette in de app</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/bk-befr.mp4" data-img="/assets/work/bk-befr.jpg" data-cap="Burger King · België vs. Frankrijk"><div class="phone"><span class="lang">FR</span><video src="/assets/work/bk-befr.mp4" poster="/assets/work/bk-befr.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Burger King</b><span>België vs. Frankrijk</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/coolblue-djiflip.mp4" data-img="/assets/work/coolblue-djiflip.jpg" data-cap="Coolblue · Unboxing DJI Flip"><div class="phone"><span class="lang">FR</span><video src="/assets/work/coolblue-djiflip.mp4" poster="/assets/work/coolblue-djiflip.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Coolblue</b><span>Unboxing DJI Flip</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/coolblue-djivoice.mp4" data-img="/assets/work/coolblue-djivoice.jpg" data-cap="Coolblue · DJI Flip met je stem"><div class="phone"><span class="lang">FR</span><video src="/assets/work/coolblue-djivoice.mp4" poster="/assets/work/coolblue-djivoice.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Coolblue</b><span>DJI Flip met je stem</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/hubo-bbq-fr.mp4" data-img="/assets/work/hubo-bbq-fr.jpg" data-cap="Hubo · Tips voor je barbecue"><div class="phone"><span class="lang">FR</span><video src="/assets/work/hubo-bbq-fr.mp4" poster="/assets/work/hubo-bbq-fr.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Hubo</b><span>Tips voor je barbecue</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/rijbewijs-perceptie.mp4" data-img="/assets/work/rijbewijs-perceptie.jpg" data-cap="Het Belgisch Rijbewijs · De perceptietest"><div class="phone"><span class="lang">NL</span><video src="/assets/work/rijbewijs-perceptie.mp4" poster="/assets/work/rijbewijs-perceptie.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Het Belgisch Rijbewijs</b><span>De perceptietest</span></figcaption></figure>
+      </div>
+
+      <div class="reveal" style="margin-top:72px">
+        <span class="eyebrow">Eigen voorbeelden · niet gesponsord</span>
+        <h3 class="sub-h">Ook zonder briefing.</h3>
+        <p class="lead" style="margin-top:14px">Producten en zaken die ik zelf gebruik, gefilmd in dezelfde stijl als een betaalde ad.</p>
+      </div>
+      <div class="hooks two reveal">
+        <figure class="clip" data-src="/assets/work/smallrig-s70.mp4" data-img="/assets/work/smallrig-s70.jpg" data-cap="SmallRig S70 · Micro-review"><div class="phone"><span class="lang">NL</span><video src="/assets/work/smallrig-s70.mp4" poster="/assets/work/smallrig-s70.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>SmallRig S70</b><span>Micro-review</span></figcaption></figure>
+        <figure class="clip" data-src="/assets/work/carwash.mp4" data-img="/assets/work/carwash.jpg" data-cap="Wash&amp;Go · Carwash-vlog"><div class="phone"><span class="lang">NL</span><video src="/assets/work/carwash.mp4" poster="/assets/work/carwash.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div><figcaption><b>Wash&amp;Go</b><span>Carwash-vlog</span></figcaption></figure>
+      </div>
+
+      <div class="reveal" style="margin-top:80px">
+        <span class="eyebrow">Acteur in een reclamespot</span>
+        <h3 class="sub-h">Soms ook in echte ads.</h3>
+      </div>
+      <div class="feature reveal" style="margin-top:32px">
+        <figure class="clip" data-src="/assets/work/sncb-ouigo.mp4" data-img="/assets/work/sncb-ouigo.jpg" data-cap="SNCB · Bruxelles-Paris avec OUIGO"><div class="phone"><span class="lang">FR</span><video src="/assets/work/sncb-ouigo.mp4" poster="/assets/work/sncb-ouigo.jpg" muted loop playsinline preload="none"></video><div class="play"><span></span></div></div></figure>
+        <div>
+          <span class="tagline">SNCB · OUIGO · FR · reclamespot</span>
+          <h3>"On a oublié la baguette."</h3>
+          <p>Naast UGC speel ik soms ook mee in echte reclamespots, zoals deze ad voor de treinverbinding Brussel-Parijs met OUIGO, die SNCB draait op Facebook en Instagram.</p>
+        </div>
+      </div>
+
+      <div class="crosslink reveal">
+        <p>Zoek je liever een vast gezicht dat elke maand content maakt voor jullie socials? Bekijk mijn werk voor Burger King, Coolblue, Hubo en meer.</p>
+        <a class="btn btn-ghost" href="/merken/">Content voor merken →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OVER MIJ -->
+  <section id="over" class="about-me">
+    <div class="wrap about-grid">
+      <figure class="polaroid reveal"><img src="/assets/me/nicolas-studio.jpg" alt="Nicolas Dkhissi in de studio" loading="lazy"><figcaption>Nicolas hier 👋</figcaption></figure>
+      <div class="reveal">
+        <span class="eyebrow">Over mij</span>
+        <h2>Hello!<br>Nicolas hier.</h2>
+        <p style="margin-top:22px">Frans en Nederlands zijn mijn twee moedertalen. Social media is ondertussen mijn derde taal geworden.</p>
+        <p>Het begon met content voor mezelf, op YouTube, TikTok en Instagram. <strong>Sinds 2022 maak ik content voor merken.</strong> Van hobby naar job, en eigenlijk nog steeds mijn grootste hobby.</p>
+        <p>Vandaag help ik merken om social-first content te bedenken en te maken: van het eerste idee en script tot opname, montage en de uiteindelijke video.</p>
+        <p><strong>Een beetje zot, bakken energie en vooral véél ideeën.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="eyebrow">Client testimonials</span>
+        <h2>Gewoon uit de chat.</h2>
+      </div>
+      <figure class="mailshot reveal">
+        <div class="mail-head"><span class="dot"></span><b>Accountable · Marketing</b><span>E-mail, 24 november 2026</span></div>
+        <img src="/assets/reviews/accountable-mail.png" alt="E-mail van Accountable: your videos performed quite well, so I wanted to ask you if we want to plan another round of videos?" loading="lazy">
+        <figcaption>Na de UGC-ads in het Frans (hierboven: 1 ad, 3 hooks)</figcaption>
+      </figure>
+      <div class="quotes reveal">
+        <div class="bubble"><p>Hey, proficiat met de viral video! 🔥 Goede uitwerking die duidelijk aanspreekt bij de kleine zelfstandigen.</p><div class="who"><b>Accountable</b> · na 252K views</div></div>
+        <div class="bubble"><p>Heyla! Zeer leuke content opnieuw. We willen de samenwerking graag verlengen.</p><div class="who"><b>Klant in powertools</b> · Bouw &amp; DIY</div></div>
+        <div class="bubble"><p>Je viens de regarder ta vidéo de chez Whirlpool, c'est vraiment bien fait.</p><div class="who"><b>Klant</b> · video in het Frans</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CALL TO ACTION -->
+  <section id="contact" style="padding:0">
+    <div class="cta-photo reveal">
+      <img src="/assets/me/nicolas-set.jpg" alt="" loading="lazy">
+      <div class="inner">
+        <h2>Let's make it<br>happen.</h2>
+        <p class="lead">Stuur me je product, je doelgroep en hoeveel video's je zoekt. Dan krijg je een voorstel met hooks en een prijs.</p>
+        <div class="hero-cta">
+          <a class="btn btn-white" href="https://wa.me/32497230702?text=Hallo%20Nicolas%2C%20ik%20zag%20je%20UGC-portfolio%20en%20wil%20graag%20samenwerken.">Stuur een WhatsApp →</a>
+          <a class="btn btn-line" href="mailto:Nicolas-contentcreator@nicolasdkhissi.com?subject=UGC-ads">Stuur een e-mail</a>
+        </div>
+        <div class="card"><a href="mailto:Nicolas-contentcreator@nicolasdkhissi.com">Nicolas-contentcreator@nicolasdkhissi.com</a><br><a href="tel:+32497230702">0497 23 07 02</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Nicolas Dkhissi · UGC creator &amp; content strategist · <a href="https://www.instagram.com/nicolasvantiktok/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@nicolasvantiktok" target="_blank" rel="noopener">TikTok</a></span>
+    <span><a href="/">KMO's</a> · <a href="/merken/">Merken</a></span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video">
+  <button class="modal-close" id="modalClose" aria-label="Sluiten">×</button>
+  <div><div class="phone" id="modalPhone"></div><p class="modal-cap" id="modalCap"></p></div>
+</div>
+<script src="/assets/pages.js"></script>
+</body>
+</html>

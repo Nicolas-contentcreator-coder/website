@@ -1,0 +1,7 @@
+DNS nicolasdkhissi.com in Canva vóór de overstap naar GitHub Pages (24/11/2026):
+A     @                 103.169.142.0   (Canva-site)
+A     www               103.169.142.0   (Canva-site)
+CNAME _acme-challenge   nicolasdkhissi.com.0d16c6db3693565f.dcv.cloudflare.com.
+TXT   @                 google-site-verification=cC6vDEb5-EXqqmBSkDy7x2YtVl-JUcMxCtXiaIyTyp8
+MX    @                 1 SMTP.GOOGLE.COM.   (mail, NIET aanraken)
+Terugzetten = beide A-records weer op 103.169.142.0.
